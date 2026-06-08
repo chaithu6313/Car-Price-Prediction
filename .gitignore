@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+SilentlyContinue
+-ErrorAction
+catboost_info/
+*.egg-info/
